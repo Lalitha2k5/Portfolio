@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="mainpage.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="menu-icon" onclick="toggleNav()">☰</div>
+<nav id="navbar">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+</nav>
+    <script>
+        function toggleNav() {
+    document.getElementById("navbar").classList.toggle("nav-active");
+}
+
+    </script>
+
+    <div class="container">
+        
+        <!-- Home Section -->
+        <section id="home">
+            <img src="new banner.png" alt="Profile Image" class="home-image">
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-box">
+            <h2>About Me</h2>
+            <p>I'm a Computer Science Engineering student at Godavari Institute of Engineering and Technology, combining a passion for innovation with practical experience. My foundation includes an AI internship at AIMER Society and ongoing training in Java Full Stack Development and UI/UX design at TechWing. Committed to delivering high-quality work, I continuously strive to expand my skill set and stay ahead in the ever-evolving tech landscape.</p>
+        </section>
+
+        <!-- Skills Section -->
+<section id="skills" class="section-box">
+    <h2>Skills</h2>
+    
+    <!-- Technical Skills -->
+    <div class="skills-container">
+        <div class="skills-category">
+            <h3>Programming Languages</h3>
+            <ul class="skills-list">
+                <li><img src="java-brands.svg" alt="Java"> Java </li>
+                <li><img src="python-brands.svg" alt="Python"> Python </li>
+                <li><img src="c-solid.svg" alt="Python"> C</li>
+            </ul>
+        </div>
+
+        <div class="skills-category">
+            <h3>Web Technical Skills</h3>
+            <ul class="skills-list">
+                <li><img src="html5-brands-solid.svg" alt="VS Code">HTML</li>
+                <li><img src="css-brands.svg" alt="GitHub"> CSS</li>
+                <li><img src="js-brands.svg"alt="MySQL"> JS</li>
+                <li><img src="angular-brands.svg" alt="Spring"> Angular</li>
+                <li><img src="react-brands.svg" alt="Eclipse">React </li>
+                <li><img src="bootstrap-brands.svg" alt="Postman">Bootstrap</li>
+
+            </ul>
+        </div>
+
+        <div class="skills-category">
+            <h3>DataBases</h3>
+            <ul class="skills-list">
+                <li><img src="database-solid.svg" alt="">Mysql </li>
+                <li><img src="icons8-oracle.svg" alt="">Oracle </li>
+            </ul>
+        </div>
+
+    
+        <div class="skills-category">
+            <h3>Backend Technologies</h3>
+            <ul class="skills-list">
+                <li><img src="circle-dot-solid.svg" alt=""> Hibernate</li>
+                <li><img src="circle-dot-solid.svg" alt=""> Rest API</li>
+                <li><img src="circle-dot-solid.svg" alt="">Jdbc </li>
+            </ul>
+        </div>
+
+        <div class="skills-category">
+            <h3>Basic Computer Skills</h3>
+            <ul class="skills-list">
+                <li><img src="icons8-microsoft-excel.svg" alt="">Microsoft Excel </li>
+                <li><img src="icons8-microsoft-word.svg" alt="">Microsoft Word </li>
+                <li><img src="icons8-power-point.svg" alt="">Power Point </li>
+            </ul>
+        </div>
+
+        <div class="skills-category">
+            <h3>Tools Known</h3>
+            <ul class="skills-list">
+                <li><img src="git-brands.svg" alt="">Git </li>
+                <li><img src="github-brands.svg" alt=""> GitHub</li>
+                <li><img src="linux-brands.svg" alt="">Linux </li>
+                <li><img src="icons8-visual-studio-code.svg" alt=""> Vs code</li>
+                <li><img src="eclipse.png" alt="">Eclipse </li>
+                <li><img src="icons8-spring-boot.svg" alt=""> Spring Boot</li>
+                <li><img src="icons8-yolo.svg" alt="">YOLOv8 </li>
+                <li><img src="icons8-hugging-face.svg" alt="">Huggingface </li>
+                <li><img src="icons8-power-point.svg" alt=""> Power BI</li>
+                <li><img src="icons8-postman-api.svg" alt=""> Postman</li>
+                <li><img src="icons8-unity.svg" alt="">Unity </li>
+                <li><img src="icons8-adobe-photoshop.svg" alt="">Adobe photoshop </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Soft Skills Section -->
+    <div class="soft-skills">
+        <h3>Interpersonal Skills</h3>
+        <p>Leadership • Problem-Solving • Team Collaboration • Time Management • Communication</p>
+        <h3>Other Strengths</h3>
+        <p>Quick Learning • Adaptability • Attention to Detail</p>
+    </div>
+</section>
+
+        
+        
+
+        <!-- Projects Section -->
+        <script>
+            function flipCard(card) {
+                card.classList.toggle("flip");
+            }
+            
+        </script>
+        <section id="projects" class="section-box">
+            <h2>Projects</h2>
+            <button class="scroll-left" onclick="scrollProjects(-300)">&#10094;</button>
+            <div class="project-container">
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <h3>Source Hub</h3>
+                            <p>A basic webpage developed using HTML and CSS, providing links of Social Media, Education, Shopping, and Bot.</p>
+                            <button onclick="flipCard(this.parentElement.parentElement.parentElement)">See me</button>
+                        </div>
+                        <div class="card-back">
+                            <a href="https://www.linkedin.com/posts/lalitha-priya-varri_webdevelopment-html-css-activity-7292253265142976512-Qv8A?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEv0YyEBgA1L1Kg2_3ZwWNhJpE8aWQp4koc" target="_blank">
+                                <img src="sourcehubpic.png" alt="source hub">
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <h3>Clothing</h3>
+                            <p>An eCommerce website developed using Angular and Bootstrap by providing details of men, women, and kids dresses types</p>
+                            <button onclick="flipCard(this.parentElement.parentElement.parentElement)">See me</button>
+                        </div>
+                        <div class="card-back">
+                            <a href="https://www.linkedin.com/in/lalitha-priya-varri/" target="_blank">
+                                <img src="clothing.png" alt="clothing">
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <h3>GGU Library</h3>
+                            <p>A college library website which provides the branch wise acadimics information of Godavari Global University. [Team Project]  </p>
+                            <button onclick="flipCard(this.parentElement.parentElement.parentElement)">See me</button>
+                        </div>
+                        <div class="card-back">
+                            <a href="https://www.linkedin.com/posts/sai-jyothi-kilaparthi-85977a298_webdevelopment-educationtech-ggu-ugcPost-7301192291874967552-NvqO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEv0YyEBgA1L1Kg2_3ZwWNhJpE8aWQp4koc" target="_blank">
+                                <img src="ggulibrary.png" alt="GGU">
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <h3>Netflix clone</h3>
+                            <p>crafted a simple Netflix Clone solely with HTML & CSS.it was a hands-on lesson in front-end finesse.</p>
+                            <button onclick="flipCard(this.parentElement.parentElement.parentElement)">See me</button>
+                        </div>
+                        <div class="card-back">
+                            <a href="https://www.linkedin.com/posts/lalitha-priya-varri_webdevelopment-netflixclone-htmlandcss-activity-7299853716818477056-t1At?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEv0YyEBgA1L1Kg2_3ZwWNhJpE8aWQp4koc" target="_blank">
+                                <img src="netflixclone.png" alt="Netflix">
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <h3>Floral Guide Bot</h3>
+                            <p>A Telegram bot that provides details about flowers, including names, families, suitable seasons, available colors, etc.</p>
+                            <button onclick="flipCard(this.parentElement.parentElement.parentElement)">See me</button>
+                        </div>
+                        <div class="card-back">
+                            <a href="https://www.linkedin.com/posts/lalitha-priya-varri_aimers-aimersociety-apsche-activity-7211755438931906561-IkCu?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEv0YyEBgA1L1Kg2_3ZwWNhJpE8aWQp4koc" target="_blank">
+                                <img src="floralgidebot.png" alt="floral Guide Bot">
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+        
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <h3>Object Detection</h3>
+                            <p>Object Detection Using YOLOv8 on Surya Namaskar posters, which detects the pose and details the name of that asana.</p>
+                            <button onclick="flipCard(this.parentElement.parentElement.parentElement)">See me</button>
+                        </div>
+                        <div class="card-back">
+                            <a href="https://www.linkedin.com/posts/lalitha-priya-varri_aimers-aimersociety-apsche-activity-7211531726777417729-lcRE?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEv0YyEBgA1L1Kg2_3ZwWNhJpE8aWQp4koc" target="_blank">
+                                <img src="suryanamaskar.png" alt="object detection">
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+        
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <h3>Image Generation</h3>
+                            <p>Using different AI tools to generate images based on requirements through the Hugging Face.</p>
+                            <button onclick="flipCard(this.parentElement.parentElement.parentElement)">See me</button>
+                        </div>
+                        <div class="card-back">
+                            <a href="https://www.linkedin.com/posts/lalitha-priya-varri_aimers-aimersociety-giet-activity-7213969149813768192-n4Pa?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEv0YyEBgA1L1Kg2_3ZwWNhJpE8aWQp4koc" target="_blank">
+                                <img src="img generation.png" alt="image generation">
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <h3>Data Visualization </h3>
+                            <p>Developed interactive dashboards to analyzing the recent Election Results using Power BI.</p>
+                            <button onclick="flipCard(this.parentElement.parentElement.parentElement)">See me</button>
+                        </div>
+                        <div class="card-back">
+                            <a href="https://www.linkedin.com/posts/lalitha-priya-varri_aimers-aimersociety-apsche-activity-7211910470805458945-6R24?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEv0YyEBgA1L1Kg2_3ZwWNhJpE8aWQp4koc" target="_blank">
+                                <img src="datavisualization.png" alt="datavisualization">
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div> 
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <h3>Visual question and answering</h3>
+                            <p>Visual Question and Answering Model leveraging pre-trained models and pipelines provided by the Hugging Face. its code processing are done at pyCharm.</p>
+                            <button onclick="flipCard(this.parentElement.parentElement.parentElement)">See me</button>
+                        </div>
+                        <div class="card-back">
+                            <a href="https://www.linkedin.com/posts/lalitha-priya-varri_aimers-aimersociety-giet-activity-7212412016085372929-V1cw?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEv0YyEBgA1L1Kg2_3ZwWNhJpE8aWQp4koc" target="_blank">
+                                <img src="vsq.png" alt="">
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>   
+                
+            </div>
+        <button class="scroll-right" onclick="scrollProjects(300)">&#10095;</button>
+        </section>
+        <script>
+            function scrollProjects(amount) {
+    document.querySelector(".project-container").scrollBy({
+        left: amount,
+        behavior: "smooth"
+    });
+}
+
+        </script>
+    
+    
+        <!-- Achievements Section -->
+        <section id="achievements" class="section-box">
+            <h2>Achievements</h2>
+            <div class="achievements-container">
+                <div class="achievement-card">
+                    <img src="nptl.png" alt="Open Source Contribution">
+                    <div class="achievement-text">
+                        <h3>Certificate of DBMS</h3>
+                        <p>Successfully completed the NPTEL course on Database Management System, covering key concepts such as relational databases, SQL, indexing, transactions, and normalization. Earned an Elite certificate by NPTEL, IIT Khanragpur.</p>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <img src="aimers.png" alt="Open Source Contribution">
+                    <div class="achievement-text">
+                        <h3>AI Internship  Certificate</h3>
+                        <p>Successfully completed a short-term internship on Artificial Intelligence, gaining hands-on experience in AI concepts, applications, and research methodologies. Organized by AIMER Society in collaboration with the APSCHE.</p>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <img src="ncccertificate.png" alt="Open Source Contribution">
+                    <div class="achievement-text">
+                        <h3>NCC A-Certificate</h3>
+                        <p>Successfully completed the Combined Annual Training Camp - II under the 6 Andhra Naval Unit NCC, Kakinada. Served as a cadet in 3(A) Girls Battalion, Kakinada. Attended the camp at Sri Prakash Engineering College, Tuni, gaining discipline, leadership, and teamwork skills.</p>
+                    </div>
+                </div><div class="achievement-card">
+                    <img src="redhat.png" alt="Open Source Contribution">
+                    <div class="achievement-text">
+                        <h3>Red Hat Linux Fundamentals (RH104)</h3>
+                        <p>Successfully attended the "Linux Fundamentals (RH104)" course under Red Hat Training and Certification. Gained hands-on experience in Linux command-line operations, system navigation, and essential administration tasks.</p>
+                    </div>
+                </div><div class="achievement-card">
+                    <img src="postman api fun.png" alt="Open Source Contribution">
+                    <div class="achievement-text">
+                        <h3>Postman API Fundamentals Student Expert</h3>
+                        <p>Contributed to an open-source project on GitHub, enhancing project functionality and collaborating with developers worldwide.</p>
+                    </div>
+                </div><div class="achievement-card">
+                    <img src="networkacd.png" alt="Open Source Contribution">
+                    <div class="achievement-text">
+                        <h3>Introduction to Cybersecurity</h3>
+                        <p>A Badge of Cisco Networking Academy – Gained foundational knowledge of cybersecurity concepts, threats, and protection strategies.</p>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <img src="networking basics.png" alt="Open Source Contribution">
+                    <div class="achievement-text">
+                        <h3>Networking Basics</h3>
+                        <p>A badge of Cisco Networking Academy (Verified) – Learned the fundamentals of computer networking, including protocols and security.</p>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <img src="python for datascience.png" alt="Open Source Contribution">
+                    <div class="achievement-text">
+                        <h3>Python for Data Science</h3>
+                        <p>A Badge of IBM Skills Network (Foundational) – Completed a comprehensive course on Python programming and its applications in data science</p>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <img src="watsonaxai.png" alt="Open Source Contribution">
+                    <div class="achievement-text">
+                        <h3>watsonx.ai Technical Essentials</h3>
+                        <p>A badge of IBM Data and AI (Foundational) – Explored AI and machine learning concepts using IBM’s Watson AI platform.                        </p>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <img src="medha.png" alt="Open Source Contribution">
+                    <div class="achievement-text">
+                        <h3>Technical Quiz <br> MEDHA Engineers' Day 2023</h3>
+                        <p>GIET Institutions, Rajamahendravaram – Participated in the Technical Quiz and qualified up to the second round during the MEDHA event held on September 15th & 16th, 2023.</p>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <img src="vignan.png" alt="Open Source Contribution">
+                    <div class="achievement-text">
+                        <h3>Throwball (Women) <br> Vignan Mahotsav 2025</h3>
+                        <p>Vignan's Foundation for Science, Technology & Research, Vadlamudi, Guntur Participated in the Throwball (Women) event as part of Vignan Mahotsav 2025, held from February 6th to 8th, 2025.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+    
+        <section id="contact" class="section-box">
+            <h2>Contact</h2>
+            <div class="contact-container">
+                <div class="contact-item">
+                    <a href=" https://github.com/Lalitha2k5
+                    " target="_blank">
+                        <img src="github-brands.svg" alt="GitHub">
+                        <p>GitHub</p>
+                    </a>
+                </div>
+                <div class="contact-item">
+                    <a href="https://www.linkedin.com/in/lalitha-priya-varri/" target="_blank">
+                        <img src="icons8-linkedin.svg" alt="LinkedIn">
+                        <p>LinkedIn</p>
+                    </a>
+                </div>
+                <div class="contact-item">
+                    <a href="https://drive.google.com/file/d/15efKB90lJBNSjYKR_eAIGqv64wPQOKQ8/view?usp=sharing" target="_blank">
+                        <img src="resume_4822911.png" alt="Resume">
+                        <p>Resume</p>
+                    </a>
+                </div>
+                <div class="contact-item">
+                        <img src="email_2164894.png" alt="Email">
+                        <p>priyaa9912@gmail.com</p>
+                </div>
+            </div>
+        </section>
+        
+        
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2024 lalithpriyavarrri. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
